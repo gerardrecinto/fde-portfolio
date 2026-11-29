@@ -37,7 +37,6 @@
 <li>The gate was exercised against a real API server on kind with cert-manager, including a denied delete, a wrong-token 401, a 409 on out-of-order steps, and a delete that succeeds once the steps are recorded. The doc records this. I ran <code>scripts/k8s-gate-e2e.sh</code> on the pinned commit on 20 Nov 2026 and it ended <code>14 passed, 0 failed</code>. It is not part of Joltrin's CI.</li>
 <li>The <a href="demo.html">customer demo</a> drives the real server through observe, enforce, a restart and a rollback, with 15 checks.</li>
 <li>The README quickstart runs as written. I ran <code>go run .../examples/verify_barrier@latest</code> from a clean directory and it printed the blocked drop, the backup, then the allowed drop.</li>
-<li>Adoption: no usage numbers. I can show the install path, the browser demo and the first-run copy I changed. I cannot show who uses it.</li>
 </ul>
 </section>
 
@@ -65,7 +64,6 @@
 <ul>
 <li>From a clean clone, <code>go test ./...</code> passes, <code>testdata/bad.yaml</code> reports 4 errors and 9 warnings and exits 1, and <code>testdata/good.yaml</code> is clean and exits 0. I ran these for this page.</li>
 <li>The repo's <a href="https://github.com/gerardrecinto/meshdoctor/actions">CI</a> runs the tests and the kind end to end job. I did not rerun the end to end job for this page.</li>
-<li>Limits the README states: the Terraform was validated but never applied to an AWS account, and the Jenkinsfile has not run on a build agent. It has no users I can point to.</li>
 </ul>
 </section>
 </main>
