@@ -18,12 +18,6 @@ The first run builds the Joltrin barrier server from a pinned commit, which took
 
 The demo takes a made-up team that wants an AI agent kept away from production drops through scoping, a runbook built from their step names, a dry run on their traces, an enforced deploy, a restart that breaks a run, and recovery.
 
-## What is real and what is simulated
-
-- Real: the server (Joltrin, MIT, built from the commit in `demo/versions.env`), the checks, and every line of output after the customer input.
-- Simulated: the team, its requirements and its agent traces in `demo/customer/`. They are not a customer and not data from any system.
-- Not claimed: no paying customer, no usage numbers. The demo runs on one machine, not in a cluster. The pinned commit has observe mode, which is not in a tagged Joltrin release yet.
-
 ## Layout
 
 ```
